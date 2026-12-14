@@ -4,7 +4,7 @@ Sou **Desenvolvedor Full Stack**, com foco principal em **backend utilizando C# 
 
 Atuo profissionalmente com desenvolvimento de software desde 2022, trabalhando com aplicações web, desktop, APIs REST, bancos de dados relacionais e serviços em nuvem.
 
-Atualmente curso **Engenharia de Computação na Universidade de Caxias do Sul (UCS)**.
+Formado em **Engenharia de Computação na Universidade de Caxias do Sul (UCS)**.
 
 ## Tecnologias
 
