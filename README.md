@@ -18,7 +18,7 @@ Atualmente trabalho como **Desenvolvedor de Software na Denker Engenharia de Sis
 
 **Engenharia de Computação**   
 Universidade de Caxias do Sul — UCS  
-2021–2026 (em andamento)
+2021–2026
 
 ## Contato
 
