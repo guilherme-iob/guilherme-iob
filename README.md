@@ -3,7 +3,9 @@
 
 <details>
 <summary>🇧🇷 Ler em português</summary>
-
+  
+---
+  
 ### Sobre mim
 
 Sou **Desenvolvedor de Software Full Stack**, com foco principal em **desenvolvimento backend utilizando C# e .NET**.
